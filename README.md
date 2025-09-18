@@ -21,7 +21,7 @@ My personal portfolio website showcasing my skills, projects, and experience as 
 * **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
 * **Design Tools:** Canva, Figma, Adobe Photoshop
 * **Version Control:** Git & GitHub
-* **Deployment:** GitHub Pages / Netlify / Vercel (choose the one you used)
+* **Deployment:** GitHub Page
 
 ---
 
@@ -37,7 +37,7 @@ My personal portfolio website showcasing my skills, projects, and experience as 
 
 ---
 
-## 📬 Contact
+## Contact
 
 * **Email:** [hopeyunia@gmail.com](mailto:hopeyunia@gmail.com)
 * **GitHub:** [github.com/hope-24-ai](https://github.com/hope-24-ai)
